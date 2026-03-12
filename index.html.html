@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>حساب مجموع عددين</title>
+<style>
+body{
+    font-family: Arial;
+    text-align:center;
+    margin-top:100px;
+}
+input{
+    padding:10px;
+    margin:10px;
+    font-size:16px;
+}
+button{
+    padding:10px 20px;
+    font-size:16px;
+}
+#result{
+    margin-top:20px;
+    font-size:20px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>حساب مجموع عددين</h1>
+
+<input id="num1" type="number" placeholder="العدد الأول">
+<br>
+
+<input id="num2" type="number" placeholder="العدد الثاني">
+<br>
+
+<button onclick="calculate()">احسب المجموع</button>
+
+<div id="result"></div>
+
+<script>
+function calculate(){
+let n1 = Number(document.getElementById("num1").value);
+let n2 = Number(document.getElementById("num2").value);
+let sum = n1 + n2;
+document.getElementById("result").innerText = "المجموع = " + sum;
+}
+</script>
+
+</body>
+</html>
